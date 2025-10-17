@@ -1,0 +1,56 @@
+2025-09-26T01:00:38.737+05:30  INFO 2432 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplication         : Starting McpShoppingListApplication using Java 21.0.6 with PID 2432 (D:\Coding stuffs\Java\Spring boot\mcp_shopping_list\target\classes started by KIIT0001 in D:\Coding stuffs\Java\Spring boot\mcp_shopping_list)
+2025-09-26T01:00:38.739+05:30  INFO 2432 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-09-26T01:00:39.584+05:30  INFO 2432 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-09-26T01:00:39.586+05:30  INFO 2432 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2025-09-26T01:00:39.586+05:30  INFO 2432 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-09-26T01:00:39.587+05:30  INFO 2432 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-09-26T01:00:39.587+05:30  INFO 2432 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-09-26T01:00:39.802+05:30  INFO 2432 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplication         : Started McpShoppingListApplication in 1.528 seconds (process running for 1.86)
+2025-09-26T01:01:44.641+05:30  INFO 5796 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplicationTests    : Starting McpShoppingListApplicationTests using Java 21.0.6 with PID 5796 (started by KIIT0001 in D:\Coding stuffs\Java\Spring boot\mcp_shopping_list)
+2025-09-26T01:01:44.642+05:30  INFO 5796 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2025-09-26T01:01:45.534+05:30  INFO 5796 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-09-26T01:01:45.537+05:30  INFO 5796 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2025-09-26T01:01:45.537+05:30  INFO 5796 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-09-26T01:01:45.538+05:30  INFO 5796 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-09-26T01:01:45.539+05:30  INFO 5796 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-09-26T01:01:45.740+05:30  INFO 5796 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplicationTests    : Started McpShoppingListApplicationTests in 1.44 seconds (process running for 2.498)
+2025-09-26T01:12:18.012+05:30  INFO 18812 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplication         : Starting McpShoppingListApplication using Java 21.0.6 with PID 18812 (D:\Coding stuffs\Java\Spring boot\mcp_shopping_list\target\classes started by KIIT0001 in D:\Coding stuffs\Java\Spring boot\mcp_shopping_list)
+2025-09-26T01:12:18.014+05:30  INFO 18812 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-09-26T01:12:18.965+05:30  INFO 18812 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-09-26T01:12:18.966+05:30  INFO 18812 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2025-09-26T01:12:18.967+05:30  INFO 18812 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-09-26T01:12:18.969+05:30  INFO 18812 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-09-26T01:12:18.970+05:30  INFO 18812 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-09-26T01:12:19.212+05:30  INFO 18812 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplication         : Started McpShoppingListApplication in 1.706 seconds (process running for 2.067)
+2025-09-26T01:18:00.294+05:30  INFO 8276 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplicationTests    : Starting McpShoppingListApplicationTests using Java 22.0.2 with PID 8276 (started by KIIT0001 in D:\Coding stuffs\Java\Spring boot\mcp_shopping_list)
+2025-09-26T01:18:00.294+05:30  INFO 8276 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2025-09-26T01:18:01.208+05:30  INFO 8276 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-09-26T01:18:01.208+05:30  INFO 8276 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2025-09-26T01:18:01.208+05:30  INFO 8276 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-09-26T01:18:01.208+05:30  INFO 8276 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-09-26T01:18:01.208+05:30  INFO 8276 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-09-26T01:18:01.418+05:30  INFO 8276 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplicationTests    : Started McpShoppingListApplicationTests in 1.53 seconds (process running for 3.419)
+2025-09-26T01:18:28.638+05:30  INFO 21804 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplicationTests    : Starting McpShoppingListApplicationTests using Java 22.0.2 with PID 21804 (started by KIIT0001 in D:\Coding stuffs\Java\Spring boot\mcp_shopping_list)
+2025-09-26T01:18:28.640+05:30  INFO 21804 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2025-09-26T01:18:29.916+05:30  INFO 21804 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-09-26T01:18:29.918+05:30  INFO 21804 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2025-09-26T01:18:29.918+05:30  INFO 21804 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-09-26T01:18:29.919+05:30  INFO 21804 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-09-26T01:18:29.920+05:30  INFO 21804 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-09-26T01:18:30.133+05:30  INFO 21804 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplicationTests    : Started McpShoppingListApplicationTests in 2.044 seconds (process running for 3.409)
+2025-09-26T01:19:11.569+05:30  INFO 14240 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplication         : Starting McpShoppingListApplication using Java 21.0.6 with PID 14240 (D:\Coding stuffs\Java\Spring boot\mcp_shopping_list\target\classes started by KIIT0001 in D:\Coding stuffs\Java\Spring boot\mcp_shopping_list)
+2025-09-26T01:19:11.570+05:30  INFO 14240 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-09-26T01:19:12.276+05:30  INFO 14240 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-09-26T01:19:12.279+05:30  INFO 14240 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2025-09-26T01:19:12.279+05:30  INFO 14240 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-09-26T01:19:12.280+05:30  INFO 14240 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-09-26T01:19:12.281+05:30  INFO 14240 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-09-26T01:19:12.452+05:30  INFO 14240 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplication         : Started McpShoppingListApplication in 1.268 seconds (process running for 1.536)
+2025-09-26T01:23:35.133+05:30  INFO 8360 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplication         : Starting McpShoppingListApplication using Java 21.0.6 with PID 8360 (D:\Coding stuffs\Java\Spring boot\mcp_shopping_list\target\classes started by KIIT0001 in D:\Coding stuffs\Java\Spring boot\mcp_shopping_list)
+2025-09-26T01:23:35.135+05:30  INFO 8360 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-09-26T01:23:35.825+05:30  INFO 8360 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-09-26T01:23:35.826+05:30  INFO 8360 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2025-09-26T01:23:35.827+05:30  INFO 8360 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-09-26T01:23:35.827+05:30  INFO 8360 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-09-26T01:23:35.828+05:30  INFO 8360 --- [mcp_shopping_list] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-09-26T01:23:35.984+05:30  INFO 8360 --- [mcp_shopping_list] [main] c.e.m.McpShoppingListApplication         : Started McpShoppingListApplication in 1.261 seconds (process running for 1.541)
